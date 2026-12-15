@@ -1,5 +1,7 @@
 # Optimized Tile-Based Image Viewer - Implementation Summary
 
+> **Note:** These notes were written during the hackathon. Some details have changed since: the viewer now uses rectangular margins around the viewport (`HIGHRES_MARGIN`, `LOWRES_MARGIN`, `CLEANUP_MARGIN`) instead of radii, loads tiles by direct URL instead of blob URLs, debounces at 100 ms, and the backend serves tiles from a SQLite database (`backend/tiles.db`). See `frontend/src/components/TileViewer.tsx` and `backend/app.py` for the current behaviour.
+
 ## Overview
 Successfully implemented an optimized tile-based image viewer with dynamic loading that only fetches the necessary tiles based on the user's current viewport position during panning. The system intelligently loads high-resolution tiles for the visible area and low-resolution preview tiles for surrounding context.
 

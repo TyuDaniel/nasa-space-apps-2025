@@ -133,7 +133,7 @@ docker-compose logs frontend
 
 ## Azure Deployment
 
-See [DEPLOYMENT.md](./DEPLOYMENT.md) for complete Azure deployment instructions.
+See [DEPLOYMENT.md](../DEPLOYMENT.md) for complete Azure deployment instructions.
 
 ### Quick Azure Deploy
 
@@ -322,7 +322,7 @@ A: For production, use Azure Application Gateway, Azure Front Door, or set up ng
 ## Support
 
 For deployment issues, see:
-- [DEPLOYMENT.md](./DEPLOYMENT.md) for Azure-specific help
+- [DEPLOYMENT.md](../DEPLOYMENT.md) for Azure-specific help
 - [IMPLEMENTATION_SUMMARY.md](./IMPLEMENTATION_SUMMARY.md) for application architecture
 - Docker logs: `docker-compose logs -f`
 

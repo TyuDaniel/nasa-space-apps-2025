@@ -22,3 +22,19 @@ docker-compose.override.yml
 .env
 .env.local
 .env.*.local
+
+# Python virtual environments
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# SQLite write-ahead files created while the backend runs
+*.db-wal
+*.db-shm
+
+# Editors
+.vscode/
+.idea/
+*.swp
