@@ -145,11 +145,6 @@ docker compose up --build
 
 nginx serves the built frontend and proxies `/api/` and `/images/` to the backend container. `start-local.ps1` does the same build-and-start on Windows. More detail, including troubleshooting and volume mounts, is in [docs/DOCKER.md](docs/DOCKER.md).
 
-Two things in the Docker setup need a fix before it will build and run cleanly:
-
-- `backend/requirements.txt` does not list `watchdog`, which `app.py` imports, so add it there.
-- `frontend/Dockerfile` builds on `node:18-alpine`, but Vite 7 needs Node 20.19+, so use `node:20-alpine` or `node:22-alpine`.
-
 ### Deploying to Azure
 
 `deploy-azure.sh` logs in with the Azure CLI, creates a resource group and an Azure Container Registry, and builds both images in the registry with `az acr build`. The resource group, region and registry name can be overridden with the `RESOURCE_GROUP`, `LOCATION` and `ACR_NAME` environment variables.

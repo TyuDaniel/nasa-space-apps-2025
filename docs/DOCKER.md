@@ -69,7 +69,7 @@ SpaceApps-2025-1/
 - **Volumes**: Mounts `images/` and `image_previews/` directories
 
 ### Frontend Container
-- **Build Stage**: Node 18 Alpine (builds React app)
+- **Build Stage**: Node 22 Alpine (builds React app)
 - **Runtime Stage**: Nginx Alpine (serves static files)
 - **Port**: 80
 - **Features**: 
